@@ -54,5 +54,5 @@ Compiled dataset license: CC BY 4.0 (Japan Open Data Lab). Where the terms of an
 | インバウンド宿泊比率 (`inbound`) | % | 国土交通省「宿泊旅行統計調査」 | 延べ宿泊者に占める外国人の割合（都道府県単位の公表値を各自治体に表示） |
 | 道の駅数 (`michinoeki`) | 駅 | 国土交通省「道の駅」登録情報の集計 |  |
 | ダム数 (`dams`) | 基 | ダム登録情報の集計 | Japan Open Data Lab が公的登録情報を集計 |
-| 建物の築年数（中央値） (`buildyear`) | 年 | 国土交通省「不動産取引価格情報」ほか | 取引事例等からの中央値 |
+| 建物の建築年（中央値） (`buildyear`) | 年 | 国土交通省「不動産取引価格情報」ほか | 取引事例等からの中央値 |
 | 旧耐震建物の割合 (`oldseismic`) | % | Project PLATEAU 建物属性ほか | 1981年以前築の建物の割合 |
